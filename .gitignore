@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.dev.vars
+
+# Created by deploy.bat - keep private, never commit
+.vapid.json
+wrangler.jsonc
